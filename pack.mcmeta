@@ -1,8 +1,8 @@
 {
 	"pack": {
-		"pack_format": 88,
-      		"min_format": 82,
-      		"max_format": 9999,
+		"pack_format": 121,
+		"min_format": 121,
+		"max_format": 9999,
 		"description": "Enchantment system rehaul and expansion"
 	}
 }

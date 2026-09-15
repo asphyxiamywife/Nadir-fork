@@ -50,7 +50,7 @@
 					"speed": 0.1
 				},
 				"requirements": {
-					"condition": "minecraft:entity_properties",
+					"type": "minecraft:entity_properties",
 					"entity": "this",
 					"predicate": {
 						"entity_type": "#nadir:horses_and_wolves",
@@ -81,7 +81,7 @@
 					"speed": 0.1
 				},
 				"requirements": {
-					"condition": "minecraft:entity_properties",
+					"type": "minecraft:entity_properties",
 					"entity": "this",
 					"predicate": {
 						"entity_type": "minecraft:player",

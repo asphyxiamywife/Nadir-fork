@@ -3,20 +3,18 @@
 		"requirement": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
-				"player": [
-					{
-						"condition": "minecraft:value_check",
-						"value": {
-							"type": "minecraft:score",
-							"target": {
-								"type": "minecraft:fixed",
-								"name": "#nadir.config"
-							},
-							"score": "nadir.config.remove_repair_cost"
+				"player": {
+					"type": "minecraft:int_value_check",
+					"value": {
+						"type": "minecraft:score",
+						"target": {
+							"type": "minecraft:fixed",
+							"name": "#nadir.config"
 						},
-						"range": 1
-					}
-				]
+						"score": "nadir.config.remove_repair_cost"
+					},
+					"test": 1
+				}
 			}
 		}
 	}

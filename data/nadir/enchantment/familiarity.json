@@ -26,31 +26,31 @@
                     "factor": 0
                 },
                 "requirements": {
-                    "condition": "minecraft:any_of",
+                    "type": "minecraft:any_of",
                     "terms": [
                         {
-                            "condition": "minecraft:entity_properties",
+                            "type": "minecraft:entity_properties",
                             "entity": "this",
                             "predicate": {
                                 "nbt": "{Sitting:1b}"
                             }
                         },
                         {
-                            "condition": "minecraft:entity_properties",
+                            "type": "minecraft:entity_properties",
                             "entity": "this",
                             "predicate": {
                                 "nbt": "{Sitting:0b}"
                             }
                         },
                         {
-                            "condition": "minecraft:entity_properties",
+                            "type": "minecraft:entity_properties",
                             "entity": "this",
                             "predicate": {
                                 "nbt": "{Tame:1b}"
                             }
                         },
                         {
-                            "condition": "minecraft:entity_properties",
+                            "type": "minecraft:entity_properties",
                             "entity": "this",
                             "predicate": {
                                 "equipment": {

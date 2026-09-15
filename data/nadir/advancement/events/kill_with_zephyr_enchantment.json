@@ -5,21 +5,25 @@
 			"trigger": "minecraft:player_killed_entity",
 			"conditions": {
 				"player": {
-					"movement": {
-						"fall_distance": {
-							"min": 1.5
-						}
-					},
-					"slots": {
-						"weapon.mainhand": {
-							"items": "minecraft:mace",
-							"components": {},
-							"predicates": {
-								"minecraft:enchantments": [
-									{
-										"enchantments": "nadir:zephyr"
-									}
-								]
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"movement": {
+							"fall_distance": {
+								"min": 1.5
+							}
+						},
+						"slots": {
+							"weapon.mainhand": {
+								"items": "minecraft:mace",
+								"components": {},
+								"predicates": {
+									"minecraft:enchantments": [
+										{
+											"enchantments": "nadir:zephyr"
+										}
+									]
+								}
 							}
 						}
 					}

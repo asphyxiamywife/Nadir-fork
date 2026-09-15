@@ -30,12 +30,12 @@
 					}
 				},
 				"requirements": {
-					"condition": "minecraft:all_of",
+					"type": "minecraft:all_of",
 					"terms": [
 						{
-							"condition": "minecraft:inverted",
+							"type": "minecraft:inverted",
 							"term": {
-								"condition": "minecraft:entity_properties",
+								"type": "minecraft:entity_properties",
 								"entity": "this",
 								"predicate": {
 									"entity_type": "#nadir:horses"
@@ -43,15 +43,15 @@
 							}
 						},
 						{
-							"condition": "minecraft:damage_source_properties",
+							"type": "minecraft:damage_source_properties",
 							"predicate": {
 								"tags": [
 									{
-										"id": "nadir:is_magic",
+										"id": "#nadir:is_magic",
 										"expected": true
 									},
 									{
-										"id": "minecraft:bypasses_invulnerability",
+										"id": "#minecraft:bypasses_invulnerability",
 										"expected": false
 									}
 								]
@@ -70,25 +70,25 @@
 					}
 				},
 				"requirements": {
-					"condition": "minecraft:all_of",
+					"type": "minecraft:all_of",
 					"terms": [
 						{
-							"condition": "minecraft:entity_properties",
+							"type": "minecraft:entity_properties",
 							"entity": "this",
 							"predicate": {
 								"entity_type": "#nadir:horses"
 							}
 						},
 						{
-							"condition": "minecraft:damage_source_properties",
+							"type": "minecraft:damage_source_properties",
 							"predicate": {
 								"tags": [
 									{
-										"id": "minecraft:is_magic",
+										"id": "#nadir:is_magic",
 										"expected": true
 									},
 									{
-										"id": "minecraft:bypasses_invulnerability",
+										"id": "#minecraft:bypasses_invulnerability",
 										"expected": false
 									}
 								]

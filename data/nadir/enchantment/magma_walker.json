@@ -27,7 +27,7 @@
 					"function": "nadir:enchantments/magma_walker/walk"
 				},
 				"requirements": {
-					"condition": "minecraft:entity_properties",
+					"type": "minecraft:entity_properties",
 					"entity": "this",
 					"predicate": {
 						"location": {

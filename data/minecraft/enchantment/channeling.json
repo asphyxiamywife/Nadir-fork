@@ -36,14 +36,14 @@
 					]
 				},
 				"requirements": {
-					"condition": "minecraft:all_of",
+					"type": "minecraft:all_of",
 					"terms": [
 						{
-							"condition": "minecraft:weather_check",
+							"type": "minecraft:weather_check",
 							"thundering": true
 						},
 						{
-							"condition": "minecraft:entity_properties",
+							"type": "minecraft:entity_properties",
 							"entity": "this",
 							"predicate": {
 								"entity_type": "minecraft:trident",
@@ -79,14 +79,14 @@
 					]
 				},
 				"requirements": {
-					"condition": "minecraft:all_of",
+					"type": "minecraft:all_of",
 					"terms": [
 						{
-							"condition": "minecraft:weather_check",
+							"type": "minecraft:weather_check",
 							"thundering": true
 						},
 						{
-							"condition": "minecraft:entity_properties",
+							"type": "minecraft:entity_properties",
 							"entity": "direct_attacker",
 							"predicate": {
 								"movement": {
@@ -123,14 +123,14 @@
 					]
 				},
 				"requirements": {
-					"condition": "minecraft:all_of",
+					"type": "minecraft:all_of",
 					"terms": [
 						{
-							"condition": "minecraft:weather_check",
+							"type": "minecraft:weather_check",
 							"thundering": true
 						},
 						{
-							"condition": "minecraft:entity_properties",
+							"type": "minecraft:entity_properties",
 							"entity": "this",
 							"predicate": {
 								"location": {
@@ -139,7 +139,7 @@
 							}
 						},
 						{
-							"condition": "minecraft:entity_properties",
+							"type": "minecraft:entity_properties",
 							"entity": "direct_attacker",
 							"predicate": {
 								"entity_type": "minecraft:trident"
@@ -153,15 +153,15 @@
 			{
 				"effect": {},
 				"requirements": {
-					"condition": "minecraft:damage_source_properties",
+					"type": "minecraft:damage_source_properties",
 					"predicate": {
 						"tags": [
 							{
-								"id": "minecraft:is_lightning",
+								"id": "#minecraft:is_lightning",
 								"expected": true
 							},
 							{
-								"id": "minecraft:bypasses_invulnerability",
+								"id": "#minecraft:bypasses_invulnerability",
 								"expected": false
 							}
 						]
@@ -202,18 +202,21 @@
 						"max_exclusive": 0.6
 					}
 				},
-				"requirements": [
-					{
-						"condition": "minecraft:location_check",
-						"predicate": {
-							"can_see_sky": true
+				"requirements": {
+					"type": "minecraft:all_of",
+					"terms": [
+						{
+							"type": "minecraft:location_check",
+							"predicate": {
+								"can_see_sky": true
+							}
+						},
+						{
+							"type": "minecraft:weather_check",
+							"thundering": true
 						}
-					},
-					{
-						"condition": "minecraft:weather_check",
-						"thundering": true
-					}
-				]
+					]
+				}
 			}
 		]
 	}

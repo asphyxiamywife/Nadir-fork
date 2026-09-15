@@ -29,7 +29,7 @@
 					}
 				},
 				"requirements": {
-					"condition": "minecraft:entity_properties",
+					"type": "minecraft:entity_properties",
 					"entity": "this",
 					"predicate": {
 						"entity_type": "#minecraft:illager"
@@ -53,7 +53,7 @@
 					]
 				},
 				"requirements": {
-					"condition": "minecraft:entity_properties",
+					"type": "minecraft:entity_properties",
 					"entity": "this",
 					"predicate": {
 						"entity_type": "#minecraft:sensitive_to_bane_of_arthropods"
