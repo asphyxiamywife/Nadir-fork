@@ -83,6 +83,7 @@ Adding different blocks to an enchanting setup can increase either of those 4 va
 - **Ancient Debris** - 7%
 - **Soul Sand** - 5%
 - **Potted Torchflower** - 3%
+- **Blue Ice** - -5%
 
 </details>
 
@@ -106,6 +107,7 @@ Adding different blocks to an enchanting setup can increase either of those 4 va
 
 - **Amethyst Buds/Clusters** - +1%, +2%, +3% and +4% respectively for each growth stage
 - **Amethyst Block** - +4%
+- **Ice Crystal** - +4%
 - **Honeycomb Block** - +8%
 - **Dragon Egg** - +15% *(doesn't stack)*
 - **Beacon** - +15% *(doesn't stack)*
@@ -248,14 +250,15 @@ Chance to not damage the enchanted item:
 - 💨 **Failsafe** [Mace] - reduces fall damage by 33% while held.
 - 🏹 **Sharpshooter** [Bows & Crossbows] [TREASURE] - shot Arrows ignore gravity and travel in a straight line.
 - 🏹 **Endless Quiver** [Bows & Crossbows] [TREASURE] - stronger variant of Infinity which ALWAYS saves shot arrows. Incompatible with Infinity itself.
-- 🍄 **Venomous** [IV] [Melee Weapons] - inflicts Poison on hit, increasing in potency with levels. Incompatible with Fire Aspect and Life Steal.
-- 💗 **Life Steal** [II] [Melee Weapons] - slowly steals life from hit mobs *(4:5 heal to damage ratio)*. Incompatible with Fire Aspect and Venomous.
+- 🍄 **Venomous** [IV] [Melee Weapons] - inflicts Poison on hit, increasing in potency with levels. Incompatible with Fire Aspect, Frost Aspect and Life Steal.
+- 💗 **Life Steal** [II] [Melee Weapons] - slowly steals life from hit mobs *(4:5 heal to damage ratio)*. Incompatible with Fire Aspect, Frost Aspect and Venomous.
+- ❄️ **Frost Aspect** [IV] [Melee Weapons] - inflicts Freezing on hit for `7 + 2 * level` seconds. The cold takes 7 seconds to set in and then deals damage every 2 seconds. Deals 5x damage to Blazes, Striders and Magma Cubes, but Undead mobs are immune. Incompatible with Fire Aspect, Venomous and Life Steal.
 
 **Tool enchantments:**
 - ⛏️ **Reach** [III] - increases tool reach by 1 block and then by 0.5 for every consecutive level.
 
 **Armor enchantments:**
-- 🛡️ **Magic Protection** [IV] - adds 3% damage reduction per level against magic-type damage. Stacks with all Protection variants.
+- 🛡️ **Magic Protection** [IV] - adds 3% damage reduction per level against magic-type damage and Freezing. Stacks with all Protection variants.
 - 💨 **Swiftfooted** [IV] [Boots] - increases movement speed by `5% + 2% * (level - 1)`
 - 🔥 **Magma Walker** [Boots] [TREASURE] - temporarily turns Lava beneath your feet into Obsidian.
 - 🍃 **Scholar** [IV] - increases dropped EXP by `10% + 5% * (level - 1)`. Stacks additively.

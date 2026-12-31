@@ -54,6 +54,7 @@
 		"nadir:grip",
 		"nadir:soulbind",
 		"nadir:life_steal",
-		"nadir:venomous"
+		"nadir:venomous",
+		"nadir:frost_aspect"
 	]
 }

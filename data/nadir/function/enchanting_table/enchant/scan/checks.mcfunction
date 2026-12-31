@@ -12,6 +12,7 @@ execute if block ~ ~ ~ #nadir:table/soul_torch_and_lantern run scoreboard player
 execute if block ~ ~ ~ potted_wither_rose run scoreboard players add @s nadir.enchanting_table.quanta 4
 execute if block ~ ~ ~ soul_sand run scoreboard players add @s nadir.enchanting_table.quanta 5
 execute if block ~ ~ ~ potted_torchflower run scoreboard players add @s nadir.enchanting_table.quanta 3
+execute if block ~ ~ ~ blue_ice run scoreboard players remove @s nadir.enchanting_table.quanta 5
 
 execute if block ~ ~ ~ #minecraft:candles[candles=1] run scoreboard players add @s nadir.enchanting_table.arcana 1
 execute if block ~ ~ ~ #minecraft:candles[candles=2] run scoreboard players add @s nadir.enchanting_table.arcana 2
@@ -30,6 +31,7 @@ execute if block ~ ~ ~ medium_amethyst_bud run scoreboard players add @s nadir.e
 execute if block ~ ~ ~ large_amethyst_bud run scoreboard players add @s nadir.enchanting_table.rectification 3
 execute if block ~ ~ ~ amethyst_cluster run scoreboard players add @s nadir.enchanting_table.rectification 4
 execute if block ~ ~ ~ amethyst_block run scoreboard players add @s nadir.enchanting_table.rectification 4
+execute if block ~ ~ ~ ice_crystal run scoreboard players add @s nadir.enchanting_table.rectification 4
 execute if block ~ ~ ~ honeycomb_block run scoreboard players add @s nadir.enchanting_table.rectification 8
 
 execute unless score #ench.lectern nadir.misc matches 1.. if block ~ ~ ~ lectern run function nadir:enchanting_table/enchant/scan/blocks/lectern

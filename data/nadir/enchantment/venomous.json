@@ -5,6 +5,7 @@
 	},
 	"exclusive_set": [
 		"minecraft:fire_aspect",
+		"nadir:frost_aspect",
 		"nadir:life_steal"
 	],
 	"supported_items": "#minecraft:enchantable/weapon",

@@ -5,7 +5,8 @@
 	},
 	"exclusive_set": [
 		"nadir:venomous",
-		"minecraft:fire_aspect"
+		"minecraft:fire_aspect",
+		"nadir:frost_aspect"
 	],
 	"supported_items": "#minecraft:enchantable/weapon",
 	"weight": 4,

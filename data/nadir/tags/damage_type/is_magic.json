@@ -5,6 +5,7 @@
 		"minecraft:indirect_magic",
 		"minecraft:thorns",
 		"minecraft:wither_skull",
-		"minecraft:wither"
+		"minecraft:wither",
+		"#minecraft:is_freezing"
 	]
 }
