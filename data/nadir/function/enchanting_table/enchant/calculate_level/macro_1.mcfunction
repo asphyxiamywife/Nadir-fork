@@ -1,1 +1,1 @@
-$return run random value 0..$(eterna)
+$execute store result score #rand2 nadir.misc run random value 0..$(eterna)

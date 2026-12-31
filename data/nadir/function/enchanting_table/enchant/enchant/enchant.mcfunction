@@ -19,7 +19,7 @@ scoreboard players operation #quanta_lower nadir.misc -= #quanta_lower_reduction
 
 execute store result storage nadir:temp enchanting.quanta.lower int 1 run scoreboard players get #quanta_lower nadir.misc
 execute store result storage nadir:temp enchanting.quanta.upper int 1 run scoreboard players get #quanta nadir.misc
-execute store result score #quanta_amp nadir.misc run function nadir:enchanting_table/enchant/enchant/macros/1 with storage nadir:temp enchanting.quanta
+function nadir:enchanting_table/enchant/enchant/macros/1 with storage nadir:temp enchanting.quanta
 
 scoreboard players operation #eterna_add nadir.misc = #eterna nadir.misc
 scoreboard players operation #eterna_add nadir.misc *= #quanta_amp nadir.misc
@@ -33,7 +33,7 @@ data modify storage nadir:temp enchanting.tag set value "#minecraft:non_treasure
 
 execute if entity @s[tag=nadir.enchanting_table.allows_treasure] run function nadir:enchanting_table/enchant/enchant/macros/2 with storage nadir:temp enchanting
 
-execute positioned ~ ~ ~ summon item_frame run function nadir:enchanting_table/enchant/enchant/edit_item_frame with storage nadir:temp enchanting
+execute as @n[type=item_display,tag=nadir.item.item_display] run function nadir:enchanting_table/enchant/enchant/apply_enchantments
 
 execute store result storage nadir:temp enchanting.lvl_to_remove int 1 run scoreboard players get @n[type=marker,tag=nadir.enchanting_table] nadir.enchanting_table.lapis_amount
 

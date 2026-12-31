@@ -5,4 +5,4 @@ scoreboard players operation #this nadir.ID = @s nadir.ID
 
 scoreboard players reset @s nadir.deaths
 
-execute as @e[type=minecraft:item,nbt={Age:0s,Item:{components:{"minecraft:enchantments":{levels:{"nadir:soulbind":1}}}}},distance=..3] run function nadir:enchantments/soulbind/link
+execute as @e[type=minecraft:item,nbt={Age:0s,Item:{components:{"minecraft:enchantments":{"nadir:soulbind":1}}}},distance=..3] run function nadir:enchantments/soulbind/link

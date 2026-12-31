@@ -1,9 +1,5 @@
 tp @s ~ ~ ~ ~1 ~
-scoreboard players set #base_angle nadir.misc 360
-scoreboard players operation #base_angle nadir.misc /= @s nadir.enchanting_table.lapis_amount
-data merge storage nadir:temp {angles:{base:0}}
-execute store result storage nadir:temp angles.base int 1 run scoreboard players get #base_angle nadir.misc
-function nadir:enchanting_table/enchant/teleport_displays with storage nadir:temp angles
+function nadir:enchanting_table/enchant/teleport_displays
 
 execute \
 	unless score @s nadir.enchanting_table.lapis_amount matches 3.. \

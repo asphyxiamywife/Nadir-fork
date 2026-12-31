@@ -1,10 +1,12 @@
 execute rotated ~ ~ run tp @n[type=item_display,distance=..1.5,tag=nadir.lapis.1] ^ ^0.65 ^1
-$execute rotated ~-$(base) ~ run tp @n[type=item_display,distance=..1.5,tag=nadir.lapis.2] ^ ^0.65 ^1
-$execute rotated ~-$(base) ~ rotated ~-$(base) ~ run tp @n[type=item_display,distance=..1.5,tag=nadir.lapis.3] ^ ^0.65 ^1
+execute if score @s nadir.enchanting_table.lapis_amount matches 2 rotated ~-180 ~ run tp @n[type=item_display,distance=..1.5,tag=nadir.lapis.2] ^ ^0.65 ^1
+execute if score @s nadir.enchanting_table.lapis_amount matches 3.. rotated ~-120 ~ run tp @n[type=item_display,distance=..1.5,tag=nadir.lapis.2] ^ ^0.65 ^1
+execute if score @s nadir.enchanting_table.lapis_amount matches 3.. rotated ~-240 ~ run tp @n[type=item_display,distance=..1.5,tag=nadir.lapis.3] ^ ^0.65 ^1
 
 execute rotated ~ ~ run tp @n[type=interaction,distance=..1.5,tag=nadir.lapis.1] ^ ^0.65 ^1
-$execute rotated ~-$(base) ~ run tp @n[type=interaction,distance=..1.5,tag=nadir.lapis.2] ^ ^0.65 ^1
-$execute rotated ~-$(base) ~ rotated ~-$(base) ~ run tp @n[type=interaction,distance=..1.5,tag=nadir.lapis.3] ^ ^0.65 ^1
+execute if score @s nadir.enchanting_table.lapis_amount matches 2 rotated ~-180 ~ run tp @n[type=interaction,distance=..1.5,tag=nadir.lapis.2] ^ ^0.65 ^1
+execute if score @s nadir.enchanting_table.lapis_amount matches 3.. rotated ~-120 ~ run tp @n[type=interaction,distance=..1.5,tag=nadir.lapis.2] ^ ^0.65 ^1
+execute if score @s nadir.enchanting_table.lapis_amount matches 3.. rotated ~-240 ~ run tp @n[type=interaction,distance=..1.5,tag=nadir.lapis.3] ^ ^0.65 ^1
 
 scoreboard players add @s nadir.misc2 1
 
